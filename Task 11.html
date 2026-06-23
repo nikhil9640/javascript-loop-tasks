@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<body>
+    <h3>Task 11: Print multiplication table for N (1 to 10)</h3>
+    <input type="number" id="input11" value="3">
+    <button onclick="runTask()">Compute</button>
+    <p id="result"></p>
+
+    <script>
+        function runTask() {
+            let n = parseInt(document.getElementById('input11').value);
+            let table = [];
+            for (let i = 1; i <= 10; i++) {
+                table.push(n * i);
+            }
+            document.getElementById('result').innerText = "Result: " + table.join(", ");
+        }
+    </script>
+</body>
+</html>

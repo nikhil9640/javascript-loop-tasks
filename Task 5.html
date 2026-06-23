@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<body>
+    <h3>Task 5: Count digits in a positive integer</h3>
+    <input type="number" id="input5" value="12345">
+    <button onclick="runTask()">Compute</button>
+    <p id="result"></p>
+
+    <script>
+        function runTask() {
+            let n = Math.abs(parseInt(document.getElementById('input5').value));
+            let count = 0;
+            let temp = n;
+            do {
+                count++;
+                temp = Math.floor(temp / 10);
+            } while (temp > 0);
+            document.getElementById('result').innerText = "Result: " + count;
+        }
+    </script>
+</body>
+</html>

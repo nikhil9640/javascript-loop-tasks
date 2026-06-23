@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<body>
+    <h3>Task 13: Check prime number</h3>
+    <input type="number" id="input13" value="17">
+    <button onclick="runTask()">Compute</button>
+    <p id="result"></p>
+
+    <script>
+        function runTask() {
+            let n = parseInt(document.getElementById('input13').value);
+            if (n <= 1) {
+                document.getElementById('result').innerText = "Result: false";
+                return;
+            }
+            let isPrime = true;
+            for (let i = 2; i <= Math.sqrt(n); i++) {
+                if (n % i === 0) {
+                    isPrime = false;
+                    break;
+                }
+            }
+            document.getElementById('result').innerText = "Result: " + isPrime;
+        }
+    </script>
+</body>
+</html>

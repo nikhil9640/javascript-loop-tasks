@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<body>
+    <h3>Task 2: Sum of even numbers up to N</h3>
+    <input type="number" id="input2" value="6">
+    <button onclick="runTask()">Compute</button>
+    <p id="result"></p>
+
+    <script>
+        function runTask() {
+            let n = parseInt(document.getElementById('input2').value);
+            let sum = 0;
+            let i = 2;
+            while (i <= n) {
+                sum += i;
+                i += 2;
+            }
+            document.getElementById('result').innerText = "Result: " + sum;
+        }
+    </script>
+</body>
+</html>

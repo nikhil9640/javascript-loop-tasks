@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<body>
+    <h3>Task 18: Sum of numbers divisible by 3 or 5 up to N</h3>
+    <input type="number" id="input18" value="10">
+    <button onclick="runTask()">Compute</button>
+    <p id="result"></p>
+
+    <script>
+        function runTask() {
+            let n = parseInt(document.getElementById('input18').value);
+            let sum = 0;
+            for (let i = 1; i <= n; i++) {
+                if (i % 3 === 0 || i % 5 === 0) {
+                    sum += i;
+                }
+            }
+            document.getElementById('result').innerText = "Result: " + sum;
+        }
+    </script>
+</body>
+</html>

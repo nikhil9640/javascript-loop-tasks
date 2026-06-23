@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<body>
+    <h3>Task 7: Reverse digits of a number</h3>
+    <input type="number" id="input7" value="1283">
+    <button onclick="runTask()">Compute</button>
+    <p id="result"></p>
+
+    <script>
+        function runTask() {
+            let n = parseInt(document.getElementById('input7').value);
+            let rev = 0;
+            while (n > 0) {
+                let digit = n % 10;
+                rev = (rev * 10) + digit;
+                n = Math.floor(n / 10);
+            }
+            document.getElementById('result').innerText = "Result: " + rev;
+        }
+    </script>
+</body>
+</html>

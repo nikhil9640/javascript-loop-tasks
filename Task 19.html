@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<body>
+    <h3>Task 19: Find smallest divisor greater than 1</h3>
+    <input type="number" id="input19" value="91">
+    <button onclick="runTask()">Compute</button>
+    <p id="result"></p>
+
+    <script>
+        function runTask() {
+            let n = parseInt(document.getElementById('input19').value);
+            let divisor = n; 
+            for (let i = 2; i <= n; i++) {
+                if (n % i === 0) {
+                    divisor = i;
+                    break;
+                }
+            }
+            document.getElementById('result').innerText = "Result: " + divisor;
+        }
+    </script>
+</body>
+</html>

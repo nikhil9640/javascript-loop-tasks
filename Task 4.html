@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<body>
+    <h3>Task 4: Factorial of N</h3>
+    <input type="number" id="input4" value="5">
+    <button onclick="runTask()">Compute</button>
+    <p id="result"></p>
+
+    <script>
+        function runTask() {
+            let n = parseInt(document.getElementById('input4').value);
+            let fact = 1;
+            let i = n;
+            while (i > 1) {
+                fact *= i;
+                i--;
+            }
+            document.getElementById('result').innerText = "Result: " + fact;
+        }
+    </script>
+</body>
+</html>

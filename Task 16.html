@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<body>
+    <h3>Task 16: Check Armstrong number</h3>
+    <input type="number" id="input16" value="153">
+    <button onclick="runTask()">Compute</button>
+    <p id="result"></p>
+
+    <script>
+        function runTask() {
+            let orig = parseInt(document.getElementById('input16').value);
+            let temp = orig;
+            let len = 0;
+            
+            let t1 = orig;
+            while (t1 > 0) { len++; t1 = Math.floor(t1 / 10); }
+            
+            let sum = 0;
+            while (temp > 0) {
+                let digit = temp % 10;
+                sum += Math.pow(digit, len);
+                temp = Math.floor(temp / 10);
+            }
+            document.getElementById('result').innerText = "Result: " + (sum === orig);
+        }
+    </script>
+</body>
+</html>

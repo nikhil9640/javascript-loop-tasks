@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<body>
+    <h3>Task 14: Count prime numbers up to N</h3>
+    <input type="number" id="input14" value="10">
+    <button onclick="runTask()">Compute</button>
+    <p id="result"></p>
+
+    <script>
+        function runTask() {
+            let n = parseInt(document.getElementById('input14').value);
+            let primeCount = 0;
+            for (let i = 2; i <= n; i++) {
+                let isPrime = true;
+                for (let j = 2; j <= Math.sqrt(i); j++) {
+                    if (i % j === 0) {
+                        isPrime = false;
+                        break;
+                    }
+                }
+                if (isPrime) primeCount++;
+            }
+            document.getElementById('result').innerText = "Result: " + primeCount;
+        }
+    </script>
+</body>
+</html>

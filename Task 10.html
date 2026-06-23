@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<body>
+    <h3>Task 10: Count occurrences of a digit in a number</h3>
+    Number: <input type="number" id="num" value="1223122"><br><br>
+    Digit: <input type="number" id="digit" value="2">
+    <button onclick="runTask()">Compute</button>
+    <p id="result"></p>
+
+    <script>
+        function runTask() {
+            let n = parseInt(document.getElementById('num').value);
+            let d = parseInt(document.getElementById('digit').value);
+            let count = 0;
+            while (n > 0) {
+                if (n % 10 === d) {
+                    count++;
+                }
+                n = Math.floor(n / 10);
+            }
+            document.getElementById('result').innerText = "Result: " + count;
+        }
+    </script>
+</body>
+</html>

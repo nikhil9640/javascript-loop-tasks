@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<body>
+    <h3>Task 1: Sum of first N natural numbers</h3>
+    <input type="number" id="input1" value="5">
+    <button onclick="runTask()">Compute</button>
+    <p id="result"></p>
+
+    <script>
+        function runTask() {
+            let n = parseInt(document.getElementById('input1').value);
+            let sum = 0;
+            for (let i = 1; i <= n; i++) {
+                sum += i;
+            }
+            document.getElementById('result').innerText = "Result: " + sum;
+        }
+    </script>
+</body>
+</html>

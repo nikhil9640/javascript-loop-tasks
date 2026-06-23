@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<body>
+    <h3>Task 17: Find first N Fibonacci numbers (numeric only)</h3>
+    <input type="number" id="input17" value="5">
+    <button onclick="runTask()">Compute</button>
+    <p id="result"></p>
+
+    <script>
+        function runTask() {
+            let n = parseInt(document.getElementById('input17').value);
+            let seq = [];
+            let a = 0, b = 1;
+            for (let i = 0; i < n; i++) {
+                seq.push(a);
+                let next = a + b;
+                a = b;
+                b = next;
+            }
+            document.getElementById('result').innerText = "Result: " + seq.join(", ");
+        }
+    </script>
+</body>
+</html>

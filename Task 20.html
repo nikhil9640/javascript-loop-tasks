@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<body>
+    <h3>Task 20: Separate sum of even and odd digits</h3>
+    <input type="number" id="input20" value="48275">
+    <button onclick="runTask()">Compute</button>
+    <p id="result"></p>
+
+    <script>
+        function runTask() {
+            let n = Math.abs(parseInt(document.getElementById('input20').value));
+            let evenSum = 0;
+            let oddSum = 0;
+            while (n > 0) {
+                let digit = n % 10;
+                if (digit % 2 === 0) {
+                    evenSum += digit;
+                } else {
+                    oddSum += digit;
+                }
+                n = Math.floor(n / 10);
+            }
+            document.getElementById('result').innerText = `Even sum: ${evenSum}, Odd sum: ${oddSum}`;
+        }
+    </script>
+</body>
+</html>

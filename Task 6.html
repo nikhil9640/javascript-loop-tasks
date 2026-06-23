@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<body>
+    <h3>Task 6: Sum of digits of a number</h3>
+    <input type="number" id="input6" value="409">
+    <button onclick="runTask()">Compute</button>
+    <p id="result"></p>
+
+    <script>
+        function runTask() {
+            let n = Math.abs(parseInt(document.getElementById('input6').value));
+            let sum = 0;
+            while (n > 0) {
+                sum += n % 10;
+                n = Math.floor(n / 10);
+            }
+            document.getElementById('result').innerText = "Result: " + sum;
+        }
+    </script>
+</body>
+</html>

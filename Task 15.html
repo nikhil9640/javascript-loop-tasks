@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<body>
+    <h3>Task 15: Find Greatest Common Divisor (GCD) by subtraction loop</h3>
+    a: <input type="number" id="inputA" value="48"><br><br>
+    b: <input type="number" id="inputB" value="18">
+    <button onclick="runTask()">Compute</button>
+    <p id="result"></p>
+
+    <script>
+        function runTask() {
+            let a = parseInt(document.getElementById('inputA').value);
+            let b = parseInt(document.getElementById('inputB').value);
+            while (a !== b) {
+                if (a > b) {
+                    a = a - b;
+                } else {
+                    b = b - a;
+                }
+            }
+            document.getElementById('result').innerText = "Result: " + a;
+        }
+    </script>
+</body>
+</html>
